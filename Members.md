@@ -15,7 +15,7 @@ This serves as a directory for our members.
   - Slack: [@chris.conmy](https://coworkames.slack.com/messages/@chris.conmy/)
 
 
-## ![Narya](https://scontent-ort2-2.xx.fbcdn.net/v/t31.0-8/14242478_303520436682753_8497468630122662217_o.jpg?oh=007d151feba09b0f3f356fe424721b72&oe=5A599E6C) Narya
+## <img src="https://scontent-ort2-2.xx.fbcdn.net/v/t31.0-8/14242478_303520436682753_8497468630122662217_o.jpg?oh=007d151feba09b0f3f356fe424721b72&oe=5A599E6C" alt="Narya" width="80"> Narya
 
 - I'm a good girl.
 - Facebook: [narya.pivonkaconmy](https://www.facebook.com/narya.pivonkaconmy)

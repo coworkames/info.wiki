@@ -5,11 +5,11 @@ Welcome to the co-work Ames Wiki, we plan to add basic information to this page.
 
 # Members
 
-[Visit our members page to see who's working here](Members.md)
+[Visit our members page to see who's working here](Members)
 
 
 # Network and the Internet
-[Click to view detailed information about the network](Network.md)
+[Click to view detailed information about the network](Network)
 
 ## Wireless Network Credentials
 

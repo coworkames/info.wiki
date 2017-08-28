@@ -15,9 +15,25 @@ This serves as a directory for our members.
   - Slack: [@chris.conmy](https://coworkames.slack.com/messages/@chris.conmy/)
 
 
+## ![Narya](https://scontent-ort2-2.xx.fbcdn.net/v/t31.0-8/14242478_303520436682753_8497468630122662217_o.jpg?oh=007d151feba09b0f3f356fe424721b72&oe=5A599E6C) Narya
+
+- I'm a good girl.
+- Facebook: [narya.pivonkaconmy](https://www.facebook.com/narya.pivonkaconmy)
+
+
 # ![Patrick Grinder](https://www.gravatar.com/avatar/f5e44bdc4cc9d4b8d6db8cdd4b836b5a) Patrick Grinder
 
+- Company: [Videxio](https://www.videxio.com/)
+- - Job title or what you do:
 
+
+- Contact Info
+  - Work Email:
+  - Mobile Phone:
+  - LinkedIn:
+  - Twitter:
+  - GitHub:
+  - Slack:
 
 
 # How to make your own image.

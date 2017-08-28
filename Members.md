@@ -3,7 +3,7 @@ This serves as a directory for our members.
 # ![Chris Conmy](https://www.gravatar.com/avatar/9e9a75bbb3a48bdbc269468d74086c0c) Chris Conmy
 
 - Company: [Videxio](https://www.videxio.com/)
-- Job title or what you do: Solutions Engineer, Documentation, Subject matter expert at Videxio on Streaming and Recording.pw
+- Job title or what you do: Solutions Engineer, Documentation, Subject matter expert at Videxio on Streaming and Recording
 
 
 - Contact Info

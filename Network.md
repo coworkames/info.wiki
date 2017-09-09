@@ -1,6 +1,20 @@
-The network 
+The network
 
 ### Wireless Password
 
 - SSID: iso-form
 - Password: 5152334086
+
+
+# Nerdy details of the network.
+
+The internet service as of 20170908 is provided by CenturyLink as a 20 meg down and 4 up service that is delivered over a bonded pair.
+
+The DSL Modem from CenturyLink
+
+In Office C, currently occupied by Videxio, the green wire coming out of the South-West corner serves as the main service point for the upstairs wired and wireless networks.
+
+The service is delivered from CenturyLink on Binding posts 8 & 9.
+
+
+## Wireless network

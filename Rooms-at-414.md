@@ -5,6 +5,17 @@ Rooms are labeled with letters starting with the back (North) door moving in a c
   - Rear entry door
 - Room B
   - Currently un-occupied.
+  - Furtherest North-West Office.
 - Room C
-    - Currently occupied by Videxio
-    - Furtherest South-West Office.
+  - Currently occupied by Videxio
+  - Furtherest South-West Office.
+- Room D
+  - Currently un-occupied.
+  - Located between Room C and Room E
+- Room E
+  - Conference Room
+- Room F
+  - Currently un-occupied.
+- Room G
+  - Currently un-occupied.
+  - Furthest South-East Office.

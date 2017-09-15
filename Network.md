@@ -1,9 +1,13 @@
 The network
 
-### Wireless Password
+## Wireless network
+The wireless network is served by an Apple Airport Extreme that supports most common wireless protocols up to and including AC.
 
+
+### Wireless SSID and Password
 - SSID: iso-form
 - Password: 5152334086
+- Wireless Security: WPA2 Personal
 
 
 # Nerdy details of the network.
@@ -15,6 +19,3 @@ The DSL Modem from CenturyLink
 In Office C, currently occupied by Videxio, the green wire coming out of the South-West corner serves as the main service point for the upstairs wired and wireless networks.
 
 The service is delivered from CenturyLink on Binding posts 8 & 9.
-
-
-## Wireless network

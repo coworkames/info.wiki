@@ -46,7 +46,7 @@ Nate is our default gateway to iso-form who is the lessee for the space.
   - LinkedIn:
   - Twitter:
   - GitHub: [rippkedesign](https://github.com/rippkedesign)
-  - Slack: @rippkedesign](https://coworkames.slack.com/messages/@rippkedesign/)
+  - Slack: [@rippkedesign](https://coworkames.slack.com/messages/@rippkedesign/)
 
 
 # How to make your own image.

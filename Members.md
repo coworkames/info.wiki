@@ -25,11 +25,11 @@ This serves as a directory for our members.
 
 
 - Contact Info
-  - Work Email:
-  - Mobile Phone:
-  - LinkedIn:
+  - Work Email: patrick.grinder@videxio.com
+  - Mobile Phone: (203)988-2171
+  - LinkedIn: https://www.linkedin.com/in/patrick-grinder-054140127/
   - Twitter:
-  - GitHub:
+  - GitHub:[grinderpatrick](https://github.com/grinderpatrick)
   - Slack:
 
 

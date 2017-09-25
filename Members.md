@@ -21,7 +21,7 @@ This serves as a directory for our members.
 
 # ![Patrick Grinder](https://www.gravatar.com/avatar/f5e44bdc4cc9d4b8d6db8cdd4b836b5a)Patrick Grinder
 - Company: [Videxio](https://www.videxio.com/)
-- - Job title or what you do:
+- - Job title or what you do: 
 
 
 - Contact Info
@@ -29,7 +29,7 @@ This serves as a directory for our members.
   - Mobile Phone: (203)988-2171
   - LinkedIn: https://www.linkedin.com/in/patrick-grinder-054140127/
   - Twitter:
-  - GitHub:[grinderpatrick](https://github.com/grinderpatrick)
+  - GitHub: [grinderpatrick](https://github.com/grinderpatrick)
   - Slack:
 
 
